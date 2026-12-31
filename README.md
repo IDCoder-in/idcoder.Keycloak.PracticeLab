@@ -1,6 +1,6 @@
-# IDCoder Profile
+# Keycloak Identity Integration: Securing a .NET API and Angular App
 
-An Angular website and a .NET Web API secured with **Keycloak** (OpenID Connect, Authorization Code flow with PKCE). Users sign in through Keycloak, the website calls the API with an access token, and the API validates the token and returns the user's profile.
+**IDCoder Profile** is a practice lab: an Angular website and a .NET Web API secured with **Keycloak** (OpenID Connect, Authorization Code flow with PKCE). Users sign in through Keycloak, the website calls the API with an access token, and the API validates the token and returns the user's profile.
 
 | Part | Technology | Address (dev) |
 |------|------------|---------------|

@@ -1,6 +1,6 @@
-# IDCoder Profile: Build It Yourself, Step by Step
+# Keycloak Identity Integration: Securing a .NET API and Angular App
 
-In this guide you build a small, working application with single sign-on:
+In this step-by-step lab you build **IDCoder Profile**, a small, working application with single sign-on:
 
 - an **Angular** website that makes users log in,
 - a **.NET Web API** that only answers logged-in users,
