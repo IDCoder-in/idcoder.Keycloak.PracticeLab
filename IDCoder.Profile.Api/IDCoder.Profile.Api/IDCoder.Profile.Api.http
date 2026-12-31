@@ -1,0 +1,6 @@
+@IDCoder.Profile.Api_HostAddress = http://localhost:5143
+
+GET {{IDCoder.Profile.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 
-namespace IDcoder.Profile.Api.Controllers
+namespace IDCoder.Profile.Api.Controllers
 {
     [ApiController]
     [Route("[controller]")]

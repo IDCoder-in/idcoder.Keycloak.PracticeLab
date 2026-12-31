@@ -1,4 +1,4 @@
-# IDcoder Profile: Build It Yourself, Step by Step
+# IDCoder Profile: Build It Yourself, Step by Step
 
 In this guide you build a small, working application with single sign-on:
 
@@ -176,7 +176,7 @@ Then choose **one** option. Option A is faster. Option B shows you what each set
      "clients": [
        {
          "clientId": "campus-internal-team2",
-         "name": "IDcoder Profile UI",
+         "name": "IDCoder Profile UI",
          "enabled": true,
          "protocol": "openid-connect",
          "publicClient": true,
@@ -276,15 +276,15 @@ This prints exactly `http://localhost:8081/realms/idcoder-realm`.
 
 ```powershell
 cd C:\Projects\idcoder-profile
-dotnet new webapi --use-controllers --no-openapi --framework net10.0 -n IDcoder.Profile.Api -o IDcoder.Profile.Api\IDcoder.Profile.Api
-cd IDcoder.Profile.Api\IDcoder.Profile.Api
+dotnet new webapi --use-controllers --no-openapi --framework net10.0 -n IDCoder.Profile.Api -o IDCoder.Profile.Api\IDCoder.Profile.Api
+cd IDCoder.Profile.Api\IDCoder.Profile.Api
 New-Item Controllers\ProfileController.cs -ItemType File
 code .
 ```
 
 `code .` opens the project in VS Code. For each file below, open it, **replace everything in it**, and save. The template also creates a sample `WeatherForecast` endpoint, which you can ignore.
 
-### 5.2 `IDcoder.Profile.Api.csproj`
+### 5.2 `IDCoder.Profile.Api.csproj`
 
 This adds the package that validates tokens.
 
@@ -416,7 +416,7 @@ This is the protected endpoint. `[Authorize]` rejects anyone without a valid tok
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
-namespace IDcoder.Profile.Api.Controllers
+namespace IDCoder.Profile.Api.Controllers
 {
     [ApiController]
     [Route("api/profile")]
@@ -989,7 +989,7 @@ The generated file contains a long welcome page. Replace all of it.
 
 ```html
 <div class="toolbar" role="banner">
-  <span>IDcoder Profile</span>
+  <span>IDCoder Profile</span>
   <div class="spacer"></div>
 </div>
 <main class="content">
@@ -1048,7 +1048,7 @@ describe('AppComponent', () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('.toolbar span')?.textContent).toContain('IDcoder Profile');
+    expect(compiled.querySelector('.toolbar span')?.textContent).toContain('IDCoder Profile');
   });
 });
 ```
@@ -1060,7 +1060,7 @@ describe('AppComponent', () => {
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>IDcoder Profile</title>
+  <title>IDCoder Profile</title>
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
@@ -1094,7 +1094,7 @@ docker start idcoder-keycloak
 **2. The API**, in its own PowerShell window. Skip this if it is still running from checkpoint 5.
 
 ```powershell
-cd C:\Projects\idcoder-profile\IDcoder.Profile.Api\IDcoder.Profile.Api
+cd C:\Projects\idcoder-profile\IDCoder.Profile.Api\IDCoder.Profile.Api
 dotnet run --launch-profile http
 ```
 

@@ -1,6 +1,6 @@
-# IDcoder Profile UI
+# IDCoder Profile UI
 
-The Angular 16 website for IDcoder Profile. Users log in through Keycloak, and the website calls the .NET API for their profile.
+The Angular 16 website for IDCoder Profile. Users log in through Keycloak, and the website calls the .NET API for their profile.
 
 Keycloak and the API must be running first: see the [main README](../README.md). To build the project from scratch, follow the [step-by-step guide](../docs/END_TO_END_SETUP.md).
 

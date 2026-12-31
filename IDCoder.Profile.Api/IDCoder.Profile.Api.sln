@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36518.9 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IDcoder.Profile.Api", "IDcoder.Profile.Api\IDcoder.Profile.Api.csproj", "{B5848BBC-3554-41AD-8FE0-80DB2440FC44}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IDCoder.Profile.Api", "IDCoder.Profile.Api\IDCoder.Profile.Api.csproj", "{B5848BBC-3554-41AD-8FE0-80DB2440FC44}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

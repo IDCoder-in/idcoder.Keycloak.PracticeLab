@@ -24,6 +24,6 @@ describe('AppComponent', () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('.toolbar span')?.textContent).toContain('IDcoder Profile');
+    expect(compiled.querySelector('.toolbar span')?.textContent).toContain('IDCoder Profile');
   });
 });

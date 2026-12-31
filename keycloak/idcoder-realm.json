@@ -4,7 +4,7 @@
   "clients": [
     {
       "clientId": "campus-internal-team2",
-      "name": "IDcoder Profile UI",
+      "name": "IDCoder Profile UI",
       "enabled": true,
       "protocol": "openid-connect",
       "publicClient": true,

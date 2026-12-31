@@ -1,4 +1,4 @@
-# IDcoder Profile
+# IDCoder Profile
 
 An Angular website and a .NET Web API secured with **Keycloak** (OpenID Connect, Authorization Code flow with PKCE). Users sign in through Keycloak, the website calls the API with an access token, and the API validates the token and returns the user's profile.
 
@@ -37,7 +37,7 @@ docker exec idcoder-keycloak /opt/keycloak/bin/kcadm.sh create realms --config /
 **3. Start the API**
 
 ```powershell
-cd IDcoder.Profile.Api\IDcoder.Profile.Api
+cd IDCoder.Profile.Api\IDCoder.Profile.Api
 dotnet run --launch-profile http
 ```
 
@@ -57,9 +57,9 @@ Next time, run `docker start idcoder-keycloak` instead of steps 1 and 2. If some
 
 | Setting | File | Default |
 |---------|------|---------|
-| Keycloak realm URL (API) | `IDcoder.Profile.Api/IDcoder.Profile.Api/Program.cs` → `keycloakAuthority` | `http://localhost:8081/realms/idcoder-realm` |
+| Keycloak realm URL (API) | `IDCoder.Profile.Api/IDCoder.Profile.Api/Program.cs` → `keycloakAuthority` | `http://localhost:8081/realms/idcoder-realm` |
 | Allowed website addresses (CORS) | Same file → `WithOrigins(...)` | `https://localhost:7100`, `http://localhost:4200` |
-| API port | `IDcoder.Profile.Api/IDcoder.Profile.Api/Properties/launchSettings.json` | `5143` |
+| API port | `IDCoder.Profile.Api/IDCoder.Profile.Api/Properties/launchSettings.json` | `5143` |
 | Keycloak URL, realm and client ID (UI) | `idcoder-profile-ui/src/app/keycloak.ts` | `http://localhost:8081`, `idcoder-realm`, `campus-internal-team2` |
 | Redirect URI | `idcoder-profile-ui/src/main.ts` → `redirectUri` | `https://localhost:7100/authorization` |
 | API address (UI), in **two** files | `idcoder-profile-ui/src/app/profile/profile.service.ts` and `idcoder-profile-ui/src/app/auth/auth.interceptor.ts` → `API_BASE` | `http://localhost:5143/api` and `http://localhost:5143` |
@@ -69,9 +69,9 @@ Next time, run `docker start idcoder-keycloak` instead of steps 1 and 2. If some
 
 If another team manages Keycloak, send them this request.
 
-> **Subject:** Request to create a Keycloak client for IDcoder Profile
+> **Subject:** Request to create a Keycloak client for IDCoder Profile
 >
-> **Application:** IDcoder Profile (Angular single-page application and .NET Web API)
+> **Application:** IDCoder Profile (Angular single-page application and .NET Web API)
 >
 > | Item | Value | Notes |
 > |------|-------|-------|
@@ -97,7 +97,7 @@ const keycloak = new Keycloak({
 });
 ```
 
-`IDcoder.Profile.Api/IDcoder.Profile.Api/Program.cs`:
+`IDCoder.Profile.Api/IDCoder.Profile.Api/Program.cs`:
 
 ```csharp
 const string keycloakAuthority = "https://keycloak.mycompany.com/realms/idcoder-realm";
@@ -111,8 +111,8 @@ In the same file, delete the line `options.RequireHttpsMetadata = false;`, becau
 ├── README.md
 ├── docs/END_TO_END_SETUP.md       # Build-it-yourself guide
 ├── keycloak/idcoder-realm.json    # Realm, client and test user to import
-├── IDcoder.Profile.Api/           # .NET Web API
-│   └── IDcoder.Profile.Api/
+├── IDCoder.Profile.Api/           # .NET Web API
+│   └── IDCoder.Profile.Api/
 │       ├── Program.cs
 │       └── Controllers/ProfileController.cs
 └── idcoder-profile-ui/            # Angular website

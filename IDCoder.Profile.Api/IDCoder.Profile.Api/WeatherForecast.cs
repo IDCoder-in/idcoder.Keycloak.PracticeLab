@@ -1,4 +1,4 @@
-namespace IDcoder.Profile.Api
+namespace IDCoder.Profile.Api
 {
     public class WeatherForecast
     {
